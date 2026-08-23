@@ -1,2 +1,2 @@
 # Lab6_leaflet
-Lab2_leaflet_154377_Cartography
+Lab6_leaflet_154377_Cartography
